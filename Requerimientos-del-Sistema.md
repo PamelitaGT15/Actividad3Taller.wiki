@@ -1,6 +1,7 @@
 # Requerimientos del Sistema – Agenda Empresarial
 
 Esta página describe los requerimientos técnicos necesarios para instalar, ejecutar y mantener el Sistema de Agenda Empresarial desarrollado para Thermo Aire y Refrigeración del Golfo.  
+
 Los requerimientos están organizados en categorías para facilitar su consulta y asegurar una implementación adecuada dentro del entorno operativo de la empresa.
 
 ---
@@ -9,7 +10,7 @@ Los requerimientos están organizados en categorías para facilitar su consulta 
 
 El sistema **NO utiliza servidor de aplicación ni servidor web**, ya que está diseñado como una aplicación local basada en consola. Se ejecuta directamente en cualquier equipo con Java.
 
-### ✔ Entorno requerido:
+### Entorno requerido:
 - **Equipo local** (computadora de oficina en Windows, Linux o macOS)
 - **No requiere Tomcat, GlassFish, Apache, Nginx ni servidores externos**
 - **No requiere navegador para funcionar**
@@ -21,7 +22,7 @@ El sistema **NO utiliza servidor de aplicación ni servidor web**, ya que está 
 
 El sistema **no utiliza una base de datos tradicional** como MySQL, SQL Server u Oracle.
 
-### ✔ Mecanismo de almacenamiento:
+### Mecanismo de almacenamiento:
 El almacenamiento se realiza mediante **archivos CSV**, que actúan como una mini base de datos:
 
 - `clientes.csv`
@@ -40,7 +41,7 @@ El almacenamiento se realiza mediante **archivos CSV**, que actúan como una min
 
 La aplicación utiliza únicamente las librerías estándar del JDK, por lo que **no requiere paquetes externos ni frameworks adicionales**.
 
-### ✔ Paquetes utilizados:
+### Paquetes utilizados:
 - `java.io`  
   Manejo de archivos: lectura y escritura de CSV.
 
@@ -50,7 +51,7 @@ La aplicación utiliza únicamente las librerías estándar del JDK, por lo que 
 - `java.nio.file`  
   Manejo seguro de rutas y verificación de existencia de archivos.
 
-### ❌ No requiere:
+### No requiere:
 - Maven  
 - Gradle  
 - Spring Boot  
