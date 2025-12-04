@@ -1,4 +1,4 @@
-Sistema de Agenda Empresarial – Wiki
+Sistema de Agenda Empresarial
 
 Bienvenido a la documentación del Sistema de Agenda Empresarial, un proyecto desarrollado para apoyar la gestión interna de clientes y proveedores en Thermo Aire y Refrigeración del Golfo.
 
@@ -6,17 +6,17 @@ En esta Wiki encontrarás toda la información técnica, funcional y operativa n
 
 📚 Tabla de Contenidos
 
-[Requerimientos](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Requerimientos)
+[Requerimientos](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Requerimientos-del-Sistema)
 
-Instalación
+[Instalación](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Instalaci%C3%B3n)
 
-Configuración
+[Configuración](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Configuraci%C3%B3n)
 
-Uso – Usuario Final
+[Uso del sistema](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Uso-del-Sistema)
 
-Uso – Administrador
+[Uso – Administrador](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Roadmap)
 
-Contribución
+[Contribución](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Roadmap)
 
 [Roadmap](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Roadmap)
 
@@ -28,16 +28,16 @@ Este proyecto consiste en una aplicación desarrollada en Java para centralizar 
 
 🚀 Objetivo de la Wiki
 
-Servir como punto central de referencia para:
+* Servir como punto central de referencia para:
 
-Instalar el sistema
+* Instalar el sistema
 
-Comprender cómo funciona
+* Comprender cómo funciona
 
-Consultar requerimientos
+* Consultar requerimientos
 
-Usar el sistema como usuario final o administrador
+* Usar el sistema como usuario final o administrador
 
-Contribuir al repositorio
+* Contribuir al repositorio
 
-Revisar el plan de desarrollo futuro
+* Revisar el plan de desarrollo futuro
