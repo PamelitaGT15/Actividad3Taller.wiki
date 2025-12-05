@@ -154,6 +154,8 @@ El Sistema de Agenda Empresarial evolucionará hacia:
 - Un módulo de reportes profesional.  
 - Un panel administrativo avanzado.  
 
+Para más información puede dar clic en el siguiente enlace: https://github.com/users/PamelitaGT15/projects/1/views/4
+
 ---
 
 # 6. Conclusión
