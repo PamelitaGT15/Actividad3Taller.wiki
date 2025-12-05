@@ -14,11 +14,9 @@ En esta Wiki encontrarás toda la información técnica, funcional y operativa n
 
 [Uso del sistema](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Uso-del-Sistema)
 
-[Contribución](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Roadmap)
+[Contribución](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Contribuci%C3%B3n)
 
 [Roadmap](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Roadmap)
-
-[Arquitectura](https://github.com/PamelitaGT15/Actividad3Taller/wiki/Arquitectura)
 
 📌 Descripción General
 
